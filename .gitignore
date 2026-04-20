@@ -1,0 +1,52 @@
+# Python virtual environment
+
+venv/
+env/
+ENV/
+
+# Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs & temp files
+
+*.log
+*.tmp
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Environment variables
+
+.env
+
+# Build / distribution
+
+build/
+dist/
+*.egg-info/
+
+# Media / output (optional - if generated)
+
+output/
+captures/
+screenshots/
+
+# Large files (optional)
+
+*.mp4
+*.avi
