@@ -2,7 +2,7 @@ import math
 import numpy as np
 
 
-SMOOTHING = 0.4
+SMOOTHING = 0.5
 
 
 def distance(p1, p2):
