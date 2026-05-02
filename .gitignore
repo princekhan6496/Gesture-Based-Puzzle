@@ -46,7 +46,6 @@ output/
 captures/
 screenshots/
 
-# Large files (optional)
 
 *.mp4
 *.avi
